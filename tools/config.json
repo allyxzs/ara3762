@@ -1,0 +1,33 @@
+{
+ "n": 3762,
+ "name": "Sleep Cycles Clock & Angle Calculator",
+ "function": "works clock math for sleep cycles: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#818cf8",
+ "layout": "split",
+ "port": 37620,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 L74 46 L110 48 L82 70 L92 106 L60 86 L28 106 L38 70 L10 48 L46 46Z\" fill=\"#818cf8\"/></svg>"
+}
